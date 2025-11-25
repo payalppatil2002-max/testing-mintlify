@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viewer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- 3D FlipBook CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/3dflipbook/dist/flipbook.style.min.css">
+</head>
+<body>
+
+    <div id="viewer-container">
+        <!-- 3D FlipBook will be created here -->
+        <div id="flipbook"></div>
+    </div>
+    
+    <!-- Right-side next page button like in the video -->
+    <div id="next-page-arrow" class="arrow-nav">
+        <i class="fas fa-chevron-right"></i>
+    </div>
+    <div id="prev-page-arrow" class="arrow-nav">
+        <i class="fas fa-chevron-left"></i>
+    </div>
+
+    <!-- The floating control bar at the bottom (remains the same) -->
+    <div id="pdf-controls">
+        <button id="zoom-out-btn" title="Zoom Out"><i class="fas fa-search-minus"></i></button>
+        <button id="zoom-in-btn" title="Zoom In"><i class="fas fa-search-plus"></i></button>
+        
+        <div class="divider"></div>
+
+        <button id="prev-page-btn" title="Previous Page"><i class="fas fa-chevron-left"></i></button>
+        
+        <div class="page-info">
+            <input type="number" id="current-page-input" value="1" min="1">
+            <span>/</span>
+            <span id="total-pages">0</span>
+        </div>
+
+        <button id="next-page-btn" title="Next Page"><i class="fas fa-chevron-right"></i></button>
+        
+        <div class="divider"></div>
+
+        <button id="fullscreen-btn" title="Toggle Fullscreen"><i class="fas fa-expand"></i></button>
+        <button id="share-btn" title="Share"><i class="fas fa-share-alt"></i></button>
+        <button id="more-options-btn" title="More Options"><i class="fas fa-ellipsis-v"></i></button>
+    </div>
+
+    <!-- 3D FlipBook Vanilla JS -->
+    <script src="https://cdn.jsdelivr.net/npm/3dflipbook/dist/flipbook.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
